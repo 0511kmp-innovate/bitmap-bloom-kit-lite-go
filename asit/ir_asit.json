@@ -1,0 +1,16 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "007-compressed-bitmap-and-bloom-cohort",
+  "repoNumber": 7,
+  "stack": "go",
+  "edition": "lite",
+  "pipelineStages": [
+    "Bitmap codec",
+    "Bloom filters",
+    "cohort operators",
+    "query/storage API"
+  ],
+  "verificationStrategy": "Codec roundtrips; false-positive tests; corruption and memory tests",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
